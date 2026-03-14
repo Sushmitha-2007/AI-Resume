@@ -1,0 +1,5 @@
+{
+  "name": "AI Resume Ranker & Feedback System",
+  "description": "An AI-powered system that ranks resumes against job descriptions, identifies the best candidate, and provides personalized improvement feedback for others.",
+  "requestFramePermissions": []
+}
